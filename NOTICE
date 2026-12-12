@@ -1,0 +1,21 @@
+hoardDB .NET driver
+Copyright 2026 Boeger IT Sh.p.k
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This product includes software developed by third parties. Each is used under
+its own licence, reproduced in that project's source distribution:
+
+  System.IO.Hashing (Microsoft)
+    Licence: MIT
+    Used for: the xxHash64 that places a key on the ring.
+
+  Konscious.Security.Cryptography.Argon2
+    Licence: MIT
+    Used for: Argon2id in the challenge-response login, behind one internal
+    function so a replacement touches one file.
+
+The test packages are not part of the library that ships:
+
+  xunit, xunit.runner.visualstudio               Apache License 2.0
+  Microsoft.NET.Test.Sdk                         MIT

@@ -1,0 +1,15 @@
+# Build output, kept out of git and out of the container job's upload.
+bin/
+obj/
+
+# The NuGet cache lives in a named container volume, never here.
+packages/
+
+# Editor and tool state.
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Test results.
+TestResults/
